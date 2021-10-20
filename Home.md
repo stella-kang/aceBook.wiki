@@ -2,10 +2,10 @@ Welcome to the aceBook wiki!
 
 # aceBook Design Documents
 
-aceBook Live (link coming soon!)
+aceBook Live _(link coming soon!)_
 
 * [MVP List](https://github.com/stella-kang/aceBook/wiki/MVP-List)
-* Schema (link coming soon!)
-* Sample State (link coming soon!)
-* Frontend Routes and Components (link coming soon!)
-* Backend Routes (link coming soon!)
+* Schema _(link coming soon!)_
+* Sample State _(link coming soon!)_
+* Frontend Routes and Components _(link coming soon!)_
+* Backend Routes _(link coming soon!)_
