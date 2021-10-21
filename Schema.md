@@ -90,13 +90,25 @@
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | author_id    | integer   | not null, indexed, foreign key |
-| recipient_id | integer   | not null, indexed, foreign key |
+| chat_id      | integer   | not null, indexed, foreign key |
 | body         | text      | not null                       |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
 * index on `author_id`, which references `users`
-* index on `recipient_id`, which references `users`
+* index on `chat_id`, which references `chats`
+
+## `chats`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, indexed, foreign key |
+| user_nickname | string    |                                |
+| title         | string    |                                |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
+
+* index on `user_id`, which references `users`
 
 ## `photos`
 | column name | data type | details                        |
