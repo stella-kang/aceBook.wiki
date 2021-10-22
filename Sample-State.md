@@ -5,20 +5,12 @@
       1: {
         id: 1,
         username: "example",
-        email: "example@email.com",
-        password_digest: "12345abcde",
-        session_token: "12345abcde",
-        created_at: "2021-10-21 23:56:25 -0400",
-        updated_at: "2021-10-21 23:56:25 -0400"
+        email: "example@email.com"
       }
       2: {
         id: 2,
         username: "another-example",
-        email: "example2@email.com",
-        password_digest: "678910fghij",
-        session_token: "678910fghij",
-        created_at: "2021-10-21 23:58:25 -0400",
-        updated_at: "2021-10-21 23:58:25 -0400"
+        email: "example2@email.com"
       }
     }
     posts: {
@@ -26,9 +18,7 @@
         id: 1,
         author_id: 1,
         content: "example post",
-        profile_id: 0,
-        created_at: "2021-10-21 23:56:25 -0400",
-        updated_at: "2021-10-21 23:56:25 -0400"
+        profile_id: 0
       }
     }
     comments: {
@@ -36,9 +26,7 @@
         id: 1,
         author_id: 1,
         content: "example comment",
-        profile_id: 1,
-        created_at: "2021-10-21 23:56:25 -0400",
-        updated_at: "2021-10-21 23:56:25 -0400"
+        profile_id: 1
       }
     }
     friends: {
@@ -46,9 +34,7 @@
         id: 1,
         user_id: 1,
         friend_id: 2,
-        status: true,
-        created_at: "2021-10-21 23:59:25 -0400",
-        updated_at: "2021-10-21 23:59:25 -0400"
+        status: true
       }
     }
   },
