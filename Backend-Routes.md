@@ -20,7 +20,7 @@
 ### `comments`
 * `GET /api/posts/:id/comments` - returns all comments on a post
 * `POST /api/posts/:id/comments` - add a comment to a post
-* `PATCH /api/posts/:id/comments - edit a comment
+* `PATCH /api/posts/:id/comments` - edit a comment
 * `DELETE /api/posts/:id/comments` - delete a comment
 
 ### `friends`
