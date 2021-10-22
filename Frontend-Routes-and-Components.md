@@ -1,0 +1,24 @@
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `NewUserForm`
+* `/newsfeed`
+  * `PostForm`
+  * `PostIndex`
+    * `PostIndexItem`
+* `/search`
+  * `FriendIndex`
+    * `FriendIndexItem`
+      * `FriendRequestButton`
+* `/user/:id`
+  * `ProfileComponent`
+  * `FriendRequestButton`
+  * `PostForm`
+  * `PostIndex`
+    * `PostIndexItem`
+* `/posts/:id`
+  * `PostShow`
+* `/posts/:id/edit`
+  * `PostForm`
