@@ -53,6 +53,7 @@
 
 * index on `user_id`, which references `users`
 * index on `friend_id`, which references `users`
+* index on `[user_id, friend_id] unique: true`
 
 # Bonus
 
