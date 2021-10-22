@@ -23,6 +23,7 @@
         author_id: 1,
         content: "example post",
         profile_id: 0,
+        created_at: 2021-10-21 23:56:25 -0400,
         comments: [1]
       }
     }
@@ -31,6 +32,7 @@
         id: 1,
         author_id: 1,
         content: "example comment",
+        created_at: 2021-10-21 23:56:25 -0400,
         post_id: 1
       }
     }
