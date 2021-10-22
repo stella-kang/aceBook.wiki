@@ -6,6 +6,6 @@ aceBook Live _(link coming soon!)_
 
 * [MVP List](https://github.com/stella-kang/aceBook/wiki/MVP-List)
 * [Schema](https://github.com/stella-kang/aceBook/wiki/Schema)
-* Sample State _(link coming soon!)_
+* [Sample State](https://github.com/stella-kang/aceBook/wiki/Sample-State)
 * Frontend Routes and Components _(link coming soon!)_
 * Backend Routes _(link coming soon!)_
