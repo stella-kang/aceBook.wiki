@@ -5,12 +5,16 @@
       1: {
         id: 1,
         username: "example",
-        email: "example@email.com"
+        email: "example@email.com",
+        profile_posts: [1],
+        friends: [2]
       }
       2: {
         id: 2,
         username: "another-example",
         email: "example2@email.com"
+        profile_posts: [],
+        friends: [1]
       }
     }
     posts: {
@@ -18,7 +22,8 @@
         id: 1,
         author_id: 1,
         content: "example post",
-        profile_id: 0
+        profile_id: 0,
+        comments: [1]
       }
     }
     comments: {
@@ -26,7 +31,7 @@
         id: 1,
         author_id: 1,
         content: "example comment",
-        profile_id: 1
+        post_id: 1
       }
     }
     friends: {
