@@ -39,4 +39,4 @@ The following routes will be defined in the App component, and will render the c
 
 ## Modals
 * create post
-* error
+* errors
