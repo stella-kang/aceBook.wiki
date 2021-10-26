@@ -11,8 +11,7 @@ The following routes will be defined in the App component, and will render the c
 ## If not logged in:
 * `/`
   * `Splash`
-* `/login`
-  * `SessionForm`
+    * `SessionForm`
 * `/signup`
   * `NewUserForm`
 
