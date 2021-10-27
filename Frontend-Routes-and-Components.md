@@ -22,6 +22,7 @@ The following routes will be defined in the App component, and will render the c
   * `PostForm`
   * `PostIndex`
     * `PostIndexItem`
+       * `CommentForm`
 * `/search`
   * `FriendIndex`
     * `FriendIndexItem`
@@ -32,11 +33,12 @@ The following routes will be defined in the App component, and will render the c
   * `PostForm`
   * `PostIndex`
     * `PostIndexItem`
+       * `CommentForm`
 * `/posts/:id`
   * `PostShow`
-* `/posts/:id/edit`
-  * `PostForm`
+     * `CommentForm`
 
 ## Modals
-* create post
+* edit post
+* edit comment
 * errors
