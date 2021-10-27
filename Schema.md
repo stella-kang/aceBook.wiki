@@ -67,9 +67,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* `likable_type` will have a value of `post` or `comment` because this table will have a polymorphic association - making both comments and posts likable
-* index on `likable_type`
-* index on `likeable_id`, which references either `comments` or `posts
+* `likable` will have a value of `post` or `comment` and point to a specific `post` or `comment` because this table will have a polymorphic association - making both comments and posts likable
 * index on `authors_id`, which references `users`
 
 ## `notifications`
@@ -81,7 +79,7 @@
 | created_at  | datetime   | not null              |
 | updated_at  | datetime   | not null              |
 
-* `notifiable_type` will have a value of `post` or `comment` because this table will have a polymorphic association - comments, posts, messages, and likes are able to trigger a notification
+* `notifiable` will have a value of `post` or `comment` and point to a specific `post` or `comment` because this table will have a polymorphic association - comments, posts, messages, and likes are able to trigger a notification
 * index on `notifiable_type`
 * index on `notifiable_id`, which references either `users`, `comments`, `messages`, or `likes`
 
