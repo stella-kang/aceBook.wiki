@@ -10,7 +10,6 @@ aceBook, a Facebook clone, is a social media application that allows users to bu
 ### 3. Profiles (2 Day)
 * Profiles will display the user's name and profile picture
 * Profiles will allow friends of that particular user to post directly to their profile (on their wall)
-* Profiles will also host an infinite scroll of all of the users posts to the newsfeed, along with posts that friends have made on their wall
 ### 4. Posts and Comments (2 Days)
 * Logged in users will be able to post to the new feed, as well as post on their friends' walls
 * Logged in users will have the ability to comment on any post that is visible to them (i.e. their posts or their friends' posts)
@@ -22,6 +21,7 @@ aceBook, a Facebook clone, is a social media application that allows users to bu
 ### 6. Newsfeed (2 Days)
 * The newsfeed will host an infinite scroll that populate with activity from the friends of the logged in user
 * This includes content that was posted by their friends, as well as content that their friends have interacted with (i.e. commented on)
+* Profiles will also host an infinite scroll of all of the users posts to the newsfeed, along with posts that friends have made on their wall
 ### 7. Production README (0.5 days)
 
 ## Bonus
