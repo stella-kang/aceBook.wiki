@@ -21,7 +21,7 @@
 | id          | integer   | not null, primary key          |
 | author_id   | integer   | not null, indexed, foreign key |
 | content     | text      | not null                       |
-| profile_id  | integer   | not null, indexed, foreign key |
+| profile_id  | integer   | indexed, foreign key           |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -29,14 +29,15 @@
 * index on  `profile_id`, which references `users`
 
 ## `comments`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| author_id   | integer   | not null, indexed, foreign key |
-| content     | text      | not null                       |
-| post_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| id                  | integer   | not null, primary key          |
+| author_id           | integer   | not null, indexed, foreign key |
+| parent_comment_id   | integer   | indexed, foreign key |
+| content             | text      | not null                       |
+| post_id             | integer   | not null, indexed, foreign key |
+| created_at          | datetime  | not null                       |
+| updated_at          | datetime  | not null                       |
 
 * index on `authors id`, which references `users`
 * index on `post_id`, which references `posts`
@@ -58,14 +59,13 @@
 # Bonus
 
 ## `likes`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| author_id     | integer   | not null, indexed, foreign key |
-| likeable_type | string    | not null, indexed              |
-| likeable_id   | integer   | not null, indexed, foreign key |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign key |
+| likeable    | reference | polymorphic: true              |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 * `likable_type` will have a value of `post` or `comment` because this table will have a polymorphic association - making both comments and posts likable
 * index on `likable_type`
@@ -73,14 +73,13 @@
 * index on `authors_id`, which references `users`
 
 ## `notifications`
-| column name     | data type | details                        |
-|-----------------|-----------|--------------------------------|
-| id              | integer   | not null, primary key          |
-| body            | text      | not null                       |
-| notifiable_type | string    | not null, indexed              |
-| notifiable_id   | integer   | not null, indexed, foreign key |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
+| column name | data type  | details               |
+|-------------|------------|-----------------------|
+| id          | integer    | not null, primary key |
+| body        | text       | not null              |
+| notifiable  | references | polymorphic: true     |
+| created_at  | datetime   | not null              |
+| updated_at  | datetime   | not null              |
 
 * `notifiable_type` will have a value of `post` or `comment` because this table will have a polymorphic association - comments, posts, messages, and likes are able to trigger a notification
 * index on `notifiable_type`
