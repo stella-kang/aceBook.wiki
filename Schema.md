@@ -21,12 +21,12 @@
 | id          | integer   | not null, primary key          |
 | author_id   | integer   | not null, indexed, foreign key |
 | content     | text      | not null                       |
-| profile_id  | integer   | indexed, foreign key           |
+| profile_id  | integer   | optional, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * index on `author_id`, which references `users`
-* index on  `profile_id`, which references `users`
+* index on  `profile_id`, which references `users` and will be optional
 
 ## `comments`
 | column name         | data type | details                        |
