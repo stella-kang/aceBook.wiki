@@ -18,13 +18,11 @@
 * `DELETE /api/posts` - delete a post
 
 ### `comments`
-* `GET /api/posts/:id/comments` - returns all comments on a post
 * `POST /api/posts/:id/comments` - add a comment to a post
-* `PATCH /api/posts/:id/comments` - edit a comment
-* `DELETE /api/posts/:id/comments` - delete a comment
+* `PATCH /api/:id/comments` - edit a comment
+* `DELETE /api/:id/comments` - delete a comment
 
 ### `friends`
-* `GET /api/users/:id/friends` - returns all friends
 * `POST /api/friends` - send a friend request
 * `DELETE /api/posts` - remove a friend
 
