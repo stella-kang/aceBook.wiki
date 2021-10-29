@@ -50,7 +50,7 @@
     modal: true/false
   },
   errors: {
-    login: ["Login credentials invalid, please try again."],
+    session: ["Login credentials invalid, please try again."],
     postForm: ["Post is empty"],
     commentForm: ["Comment is empty"],
     signUpForm: ["The fields in red are invalid"]
