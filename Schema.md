@@ -33,7 +33,7 @@
 |---------------------|-----------|--------------------------------|
 | id                  | integer   | not null, primary key          |
 | author_id           | integer   | not null, indexed, foreign key |
-| parent_comment_id   | integer   | indexed, foreign key |
+| parent_comment_id   | integer   | optional, indexed, foreign key |
 | content             | text      | not null                       |
 | post_id             | integer   | not null, indexed, foreign key |
 | created_at          | datetime  | not null                       |
