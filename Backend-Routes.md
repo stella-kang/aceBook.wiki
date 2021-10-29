@@ -7,7 +7,7 @@
 * `POST /api/users` - users sign up
 
 ### `session`
-* `GET /api/session` - log in
+* `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
 ### `posts`
