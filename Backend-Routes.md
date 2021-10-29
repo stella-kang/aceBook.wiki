@@ -11,7 +11,6 @@
 * `DELETE /api/session` - log out
 
 ### `posts`
-* `GET /api/users/:id/posts` - returns all posts from a users wall
 * `GET /api/posts` - returns all posts for the news feed feature
 * `POST /api/posts` - add a post to a user's profile or the news feed
 * `PATCH /api/posts` - edit a post
