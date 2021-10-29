@@ -41,6 +41,7 @@
 
 * index on `authors id`, which references `users`
 * index on `post_id`, which references `posts`
+* index on `parent_comment_id`, which references `comments`
 
 ## `friends`
 | column name | data type | details                        |
