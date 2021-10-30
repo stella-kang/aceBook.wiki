@@ -14,7 +14,7 @@
 * `GET /api/newsfeed` - returns all posts for newsfeed feature
 
 ### `profile`
-* `GET /api/profile` - returns all posts for the profile feature
+* `GET /api/profile` - returns all posts for the wall feature
 
 ### `posts`
 * `GET /api/posts/:id` - returns details for a specific post
