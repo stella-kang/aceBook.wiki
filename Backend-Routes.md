@@ -10,8 +10,14 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
+### `newsfeed`
+* `GET /api/newsfeed` - returns all posts for newsfeed feature
+
+### `profile`
+* `GET /api/profile` - returns all posts for the profile feature
+
 ### `posts`
-* `GET /api/posts` - returns all posts for the news feed feature
+* `GET /api/posts/:id` - returns details for a specific post
 * `POST /api/posts` - add a post to a user's profile or the news feed
 * `PATCH /api/posts` - edit a post
 * `DELETE /api/posts` - delete a post
