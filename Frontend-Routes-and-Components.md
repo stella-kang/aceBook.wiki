@@ -20,8 +20,8 @@ The following routes will be defined in the App component, and will render the c
   * redirect to `/newsfeed`
 * `/newsfeed`
   * `PostForm`
-  * `PostIndex`
-    * `PostIndexItem`
+  * `NewsfeedContainer`
+    * `PostItem`
        * `CommentForm`
 * `/search`
   * `FriendIndex`
