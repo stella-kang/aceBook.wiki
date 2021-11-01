@@ -7,20 +7,20 @@ aceBook, a Facebook clone, is a social media application that allows users to bu
 * When logging in, users will asked to input information that will be used to compile their profile (name and profile picture), which can be edited at a later time
 * Error messages will be raised if an invalid input is received at any point during the account creation process
 * aceBook functionality will not be available to logged out users
-### 3. Profiles (2 Days)
-* Profiles will display the user's name and profile picture
-* Profiles will allow friends of that particular user to post directly to their profile (on their wall)
-### 4. Posts (1 Day)
+### 3. Posts (1 Day)
 * Logged in users will be able to post to the new feed, as well as post on their friends' walls
 * Post visibility will be limited to posts on the user's wall, their friend's walls, and their newsfeed
 * Logged in users will be able to delete or edit their posts
-### 5. Comments (1 Day)
+### 4. Profiles (2 Days)
+* Profiles will display the user's name and profile picture
+* Profiles will allow friends of that particular user to post directly to their profile (on their wall)
+### 5. Friends (1 Days)
+* Logged in users will have the ability to add friends by sending a friend request
+* Friend requests can only be sent by navigating to the respective user's profile, which can be found by searching their name via the search tool
+### 6. Comments (1 Day)
 * Logged in users will have the ability to comment on any post that is visible to them (i.e. their posts or their friends' posts)
 * Comment visibility will be limited to their corresponding post visibility
 * Logged in users will be able to delete or edit their comments
-### 6. Friends (1 Days)
-* Logged in users will have the ability to add friends by sending a friend request
-* Friend requests can only be sent by navigating to the respective user's profile, which can be found by searching their name via the search tool
 ### 7. Newsfeed (2 Days)
 * The newsfeed will host an infinite scroll that populate with activity from the friends of the logged in user
 * This includes content that was posted by their friends, as well as content that their friends have interacted with (i.e. commented on)
