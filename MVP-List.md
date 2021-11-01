@@ -7,7 +7,7 @@ aceBook, a Facebook clone, is a social media application that allows users to bu
 * When logging in, users will asked to input information that will be used to compile their profile (name and profile picture), which can be edited at a later time
 * Error messages will be raised if an invalid input is received at any point during the account creation process
 * aceBook functionality will not be available to logged out users
-### 3. Profiles (2 Day)
+### 3. Profiles (2 Days)
 * Profiles will display the user's name and profile picture
 * Profiles will allow friends of that particular user to post directly to their profile (on their wall)
 ### 4. Posts (1 Day)
