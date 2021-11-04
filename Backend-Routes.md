@@ -3,8 +3,8 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns information on all users for the friend search feature
-* `POST /api/users` - users sign up
+* `POST /api/users` - user sign up
+* `PATCH /api/users/:edit` - edit a user's profile and account details
 
 ### `session`
 * `POST /api/session` - log in
@@ -17,7 +17,6 @@
 * `GET /api/profile` - returns all posts for the wall feature
 
 ### `posts`
-* `GET /api/posts/:id` - returns details for a specific post
 * `POST /api/posts` - add a post to a user's profile or the news feed
 * `PATCH /api/posts` - edit a post
 * `DELETE /api/posts` - delete a post
