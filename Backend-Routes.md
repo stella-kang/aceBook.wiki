@@ -3,9 +3,10 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users/id` - fetch information of a particular user
+* `GET /api/users/:id` - fetch information of a particular user
+* `GET /api/users/:id` - fetch information of a particular user
 * `POST /api/users` - user sign up
-* `PATCH /api/users/:edit` - edit a user's profile and account details
+* `PATCH /api/users/:id` - edit a user's profile and account details
 
 ### `session`
 * `POST /api/session` - log in
@@ -24,8 +25,8 @@
 
 ### `comments`
 * `POST /api/posts/:post_id/comments` - add a comment to a post
-* `PATCH /api/:id/comments` - edit a comment
-* `DELETE /api/:id/comments` - delete a comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - delete a comment
 
 ### `friends`
 * `GET /api/users/:user_id/friends` - send a friend request
