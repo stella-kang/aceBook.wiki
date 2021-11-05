@@ -24,7 +24,7 @@
 * `DELETE /api/posts` - delete a post
 
 ### `comments`
-* `POST /api/posts/:post_id/comments` - add a comment to a post
+* `POST /api/comments` - add a comment
 * `PATCH /api/comments/:id` - edit a comment
 * `DELETE /api/comments/:id` - delete a comment
 
