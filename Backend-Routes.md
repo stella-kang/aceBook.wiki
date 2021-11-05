@@ -3,8 +3,8 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users/:id` - fetch information of a particular user
-* `GET /api/users/:id` - fetch information of a particular user
+* `GET /api/users/` - fetch all users
+* `GET /api/users/:id` - fetch a particular user
 * `POST /api/users` - user sign up
 * `PATCH /api/users/:id` - edit a user's profile and account details
 
@@ -13,10 +13,10 @@
 * `DELETE /api/session` - log out
 
 ### `newsfeed`
-* `GET api/users/:user_id/profile` - returns all posts for newsfeed feature
+* `GET api/users/:user_id/profile` - fetch all posts for newsfeed feature
 
 ### `profile`
-* `GET /api/profile` - returns all posts for the wall feature
+* `GET /api/users/:user_id/profile` - fetch all posts for a particular user's wall feature
 
 ### `posts`
 * `POST /api/posts` - add a post to a user's profile or the news feed
@@ -29,7 +29,7 @@
 * `DELETE /api/comments/:id` - delete a comment
 
 ### `friends`
-* `GET /api/users/:user_id/friends` - send a friend request
+* `GET /api/users/:user_id/friends` - fetch friends for a particular user
 * `POST /api/friends` - send a friend request
 * `POST /api/friends/:id` - update a friend request by approving
 * `DELETE /api/friends:/id` - remove a friend
