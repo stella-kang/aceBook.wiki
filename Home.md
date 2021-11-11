@@ -2,7 +2,7 @@ Welcome to the aceBook wiki!
 
 # aceBook Design Documents
 
-aceBook Live _(link coming soon!)_
+[aceBook Live](https://skang-acebook.herokuapp.com/#/newsfeed)
 
 * [MVP List](https://github.com/stella-kang/aceBook/wiki/MVP-List)
 * [Schema](https://github.com/stella-kang/aceBook/wiki/Schema)
