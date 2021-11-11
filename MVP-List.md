@@ -1,4 +1,4 @@
-aceBook, a Facebook clone, is a social media application that allows users to build a unique profile through which they can connect and interact with other users and their profiles, as well as post and view text content on a newsfeed.
+aceBook, a Facebook clone, is a social media application that allows users to build a unique profile through which they can connect and interact with other users, as well as post and view text and image content on a newsfeed or a user's profile.
 
 ### 1. Hosting Heroku (0.5 days)
 ### 2. Account Creation, Demo Login, and User Authentication (2 days)
@@ -17,34 +17,26 @@ aceBook, a Facebook clone, is a social media application that allows users to bu
 * Logged in users will be able to delete or edit their comments
 ### 5. Friends (1 Days)
 * Logged in users will have the ability to add friends by sending a friend request
-* Friend requests can only be sent by navigating to the respective user's profile, which can be found by searching their name via the search tool
+* Friend requests can be sent by navigating to the respective user's profile, which can be found by searching their name via the search tool
+* Friend requests can also be sent directly from the search page, without navigating to that user's profile
 ### 6. Profiles (2 Days)
-* Profiles will display the user's name and profile picture
-* Profiles will allow friends of that particular user to post directly to their profile (on their wall)
+* Profiles will display the user's name, profile picture, and cover photo
+* Profiles will allow friends of that particular user to post directly to their profile (i.e. on their wall)
 ### 7. Newsfeed (2 Days)
-* The newsfeed will host an infinite scroll that populate with activity from the friends of the logged in user
-* This includes content that was posted by their friends, as well as content that their friends have interacted with (i.e. commented on)
-* Profiles will also host an infinite scroll of all of the users posts to the newsfeed, along with posts that friends have made on their wall
+* The newsfeed will host all posts that were made by the current user's friends, as well as the current user themselves
+* Profiles will host the user's posts to the newsfeed, along with posts that friends have made directly onto their wall
 ### 8. Production README (0.5 days)
 
 ## Bonus
 
-### Notifications
-* The logged in user will receive a notification once a user has posted on their wall or interacted with one of their posts
-* Clicking on the notification will direct them to the post that triggered the notification
-* If the user does not click on the notification right away or if the user receives a notification while they are logged out, the notification will be stored in a notifications section in the app
-* The notifications section will also store a history of all notification, even after they have been viewed
+### Notifications (Friend Requests)
+* The logged in user will receive a notification when they have outstanding friend requests to accept
+* They will be able to navigate to the profile of the user who sent them a friend request by clicking the body of the request
 ### Likes
 * Users will have the ability to interact with posts by liking them
-* Similarly to comments, this will trigger a notification
-* Users will also receive post that their friends have liked on their newsfeed
 * Comments will also be likeable
 ### Instant Messaging
 * Users will be able to instant message their friends in the aceBook app
-* If a friend is not online eat the moment, the message will be saved for them to review later
 ### Pictures/Albums
-* Users will be able to post multimedia content on aceBook, along with simple text
-* Users can post any amount of photos, and organize them in albums in the app
-* A preview of photos and albums posted by a user will be available on their profile -- clicking the preview will redirect the user to their photos page
-* The photos page will display the photos in their respective albums, and allow users to view individual photos
-* Photos that friends have posted or interacted wih will also be displayed in the newsfeed
+* Users will be able to post multimedia content such as a photo on aceBook, along with simple text
+* The photo will be viewable as part of a post's main content body
