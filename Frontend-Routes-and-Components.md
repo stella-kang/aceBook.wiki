@@ -3,6 +3,7 @@
   * App
     * NavHeader
       * Search
+      * Middle Icons
       * Nav Links
     * [Main Component]
 
@@ -12,33 +13,32 @@ The following routes will be defined in the App component, and will render the c
 * `/`
   * `Splash`
     * `SessionForm`
-* `/signup`
-  * `NewUserForm`
 
 ## If logged in:
 * `/`
   * redirect to `/newsfeed`
 * `/newsfeed`
-  * `PostForm`
   * `NewsfeedContainer`
+    * `PostForm`
+    * `Contact List`
+    * `Navigation Links`
     * `PostItem`
+       * `CommentItem`
        * `CommentForm`
 * `/search`
-  * `FriendIndex`
-    * `FriendIndexItem`
+  * `Search`
+    * `SearchFriendItem`
       * `FriendRequestButton`
+      * `MessageButton`
 * `/user/:id`
   * `ProfileComponent`
   * `FriendRequestButton`
   * `PostForm`
-  * `PostIndex`
-    * `PostIndexItem`
-       * `CommentForm`
-* `/posts/:id`
-  * `PostShow`
+  * `PostIndexItem`
+     * `CommentItem`
      * `CommentForm`
 
 ## Modals
 * edit post
 * edit comment
-* errors
+* signup as new user
