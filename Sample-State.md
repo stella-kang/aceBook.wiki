@@ -43,18 +43,43 @@
         friend_id: 2,
         status: true
       }
+      2: { 
+        id: 1,
+        user_id: 2,
+        friend_id: 1,
+        status: true
+      }
+    }
+    messages: {
+      1: { 
+        id: 1,
+        author_id: 1,
+        chat_id: 2,
+        body: "..."
+      }
+    }
+    chats: {
+      1: { 
+        id: 1,
+        user1_id: 1,
+        user2_id: 2,
+      }
+    }
+    likes: {
+      1: { 
+        id: 1,
+        author_id: 1,
+        likeable_id: 1,
+        likeable_type: Post
+      }
     }
   },
   ui: {
-    loading: true/false,
     modal: true/false
   },
   errors: {
     session: ["Login credentials invalid, please try again."],
-    postForm: ["Post is empty"],
-    commentForm: ["Comment is empty"],
-    signUpForm: ["The fields in red are invalid"]
   },
-  session: { currentUserID: 1 }
+  session: { currentUserId: 1 }
 }
 ```
