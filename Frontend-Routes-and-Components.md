@@ -1,11 +1,14 @@
 ## Organization of Frontend Components
 * Root
   * App
-    * NavHeader
+    * NavBar
       * Search
       * Middle Icons
-      * Nav Links
+      * Profile Link
+      * Notification Button
+      * Logout Button
     * [Main Component]
+    * Chats
 
 The following routes will be defined in the App component, and will render the components in the [Main Component]
 
